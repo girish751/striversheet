@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0044-wildcard-matching](https://github.com/girish751/striversheet/tree/main/0044-wildcard-matching/) | Hard |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/girish751/striversheet/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0198-house-robber](https://github.com/girish751/striversheet/tree/main/0198-house-robber/) | Medium |
 | [0583-delete-operation-for-two-strings](https://github.com/girish751/striversheet/tree/main/0583-delete-operation-for-two-strings/) | Medium |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0044-wildcard-matching](https://github.com/girish751/striversheet/tree/main/0044-wildcard-matching/) | Hard |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/girish751/striversheet/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0330-patching-array](https://github.com/girish751/striversheet/tree/main/0330-patching-array/) | Hard |
 | [0420-strong-password-checker](https://github.com/girish751/striversheet/tree/main/0420-strong-password-checker/) | Hard |
@@ -150,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0044-wildcard-matching](https://github.com/girish751/striversheet/tree/main/0044-wildcard-matching/) | Hard |
 | [0126-word-ladder-ii](https://github.com/girish751/striversheet/tree/main/0126-word-ladder-ii/) | Hard |
 | [0165-compare-version-numbers](https://github.com/girish751/striversheet/tree/main/0165-compare-version-numbers/) | Medium |
 | [0394-decode-string](https://github.com/girish751/striversheet/tree/main/0394-decode-string/) | Medium |
@@ -268,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0044-wildcard-matching](https://github.com/girish751/striversheet/tree/main/0044-wildcard-matching/) | Hard |
 | [0394-decode-string](https://github.com/girish751/striversheet/tree/main/0394-decode-string/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
